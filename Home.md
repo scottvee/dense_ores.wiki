@@ -4,7 +4,7 @@ So I added three tiers of new blocks: Deep, Dense and Ultra Dense.
 
 The new tiers of ores are Stone, Coal Ore, Copper Ore, Diamond ore, Gold Ore, Iron Ore. Mese Ore.
 
-The textures are original, based on a 32x32 update of the default:stone texture with color mapping.  It took a while to settle on the colors I wanted.  I also did some 32x32 tweaking of the ore layer textures with some rotations to create some striking new patterns.  The colors are subtle, and in a poorly lit cave you might walk right past Deep and Dense ores.  I didn't want them to be glaringly obvious.  Ultra Dense stone and ores are a pale maroon color and quite a bit easier to spot.
+The textures are original, based on a 32x32 update of the default:stone texture with color mapping.  It took a while to settle on the colors I wanted.  I also did some 32x32 tweaking of the ore layer textures with some resized overlays to give the appearance of incremental density.  The colors are subtle, and in a poorly lit cave you might walk right past Deep and Dense ores.  I didn't want them to be glaringly obvious.  Ultra Dense stone and ores are a pale maroon color and quite a bit easier to spot.
 
 Deep, Dense and Ultra Dense stone can be crafted into 2, 3 and 4 regular stone, or used as decorative blocks in their own right.  You can also craft the stones into their matching stone bricks.
 
@@ -20,4 +20,3 @@ Ultra Dense ore spawns between -5000 and -31000y.
 
 I hope that, if I balanced this properly, you will be happy to see some color in the deeper layers of the world, and when you see the new colors you will start picking around looking for the new ores ... enjoy.
 
-I do have plans to add a few ores from other mods (like mese), as well as stone bricks for each new stone type, stairs and slabs and some config to help tweak the rarity of the ore spawning.
